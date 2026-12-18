@@ -3,11 +3,9 @@
 
 🏐 **[GAA Pitch](https://gaapitch.com)**
 
-I coach a local GAA team and was spending far too much time planning training sessions. I wrote a small script to generate PDFs that I could share with the other coaches on WhatsApp. People liked them and started asking me to do the same for their teams.
+What started as a small script to generate training plans for the GAA team I coach soon had other coaches asking for their own. Rather than plan training for the entire club every week, I built a web app so they could do it themselves.
 
-Rather than spend my evenings planning training for the entire club, I built GAA Pitch so they could do it themselves.
-
-It's since grown into a training and season planner for Gaelic football and hurling, with interactive pitch diagrams, AI-generated drills and sessions, and insights into which skills your team might be neglecting.
+GAA Pitch is now a full training and season planner for Gaelic football and hurling, with interactive pitch diagrams, AI-generated drills and sessions, and insights into which skills your team might be neglecting.
 
 🛠️ **[StringOps.ai](https://stringops.ai)**
 
